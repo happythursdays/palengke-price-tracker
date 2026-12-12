@@ -2,13 +2,21 @@
 
 Weekly retail prices of rice, fish, meat, eggs, vegetables, fruits and other basic goods in Metro Manila public markets, collected from the Department of Agriculture's Bantay Presyo reports (2023 to present).
 
+**Live dashboard:** https://palengke-price-tracker.streamlit.app/
+
+![Overview page](screenshots/overview.png)
+
 A Streamlit dashboard on top of the data has three pages:
 
-- **Overview:** this week's prices for six staples against last week and a year ago, the item with the biggest change over the year, this week's biggest movers, and how much each category moves from October to December
+- **Overview:** this week's prices for six staples against last week and a year ago, the item with the biggest change over the year, this week's biggest movers, which items are cheaper or pricier than usual, and how ten Noche Buena ingredients change from October to December
 - **Item explorer:** any of the 127 items against its usual price over 3 months, a year or since 2023, with its recent weeks and where each price came from
 - **About the data:** how the 167 reports became one database, and how far to trust the weeks read from scans
 
-Every headline and number on the dashboard is computed from the database, so the page updates itself when a new week is added. Weeks read from scans are drawn as a lighter line everywhere.
+Every headline and number on the dashboard is computed from the database, so the page updates itself when a new week is added. Weeks read from scans are drawn as a dashed line everywhere.
+
+![Item explorer page](screenshots/explorer.png)
+
+![About the data page](screenshots/data.png)
 
 ## Why
 
