@@ -1,0 +1,242 @@
+rice_origin,commodity,specification,item_id
+,Beef Brisket,Meat w/ Bones,beef_brisket_local
+,Beef Brisket,Meat with Bones,beef_brisket_local
+,"Beef Brisket, Local",Meat with Bones,beef_brisket_local
+,"Brisket (Punta y Pecho), Local","Meat with Bones, Fresh or Chilled",beef_brisket_local
+,"Rump (Tapadera), Imported",Frozen,beef_rump_imported
+,Beef Rump,Lean Meat/ Tapadera,beef_rump_local
+,Beef Rump,Lean Meat/Tapadera,beef_rump_local
+,"Beef Rump, Local",Lean Meat/ Tapadera,beef_rump_local
+,Whole Chicken,Fully Dressed,chicken_whole
+,"Whole Chicken, Local",Fully Dressed,chicken_whole
+,"Whole Chicken, Unbranded","Fresh or Chilled, Unbranded",chicken_whole
+,"Corn Cracked (Yellow, Feed Grade)",,corn_cracked_feed
+,Corn Grits (Feed Grade),,corn_grits_feed
+,"Corn Grits (White, Food Grade)",,corn_grits_white_food
+,"Corn Grits (White, Food Grade)",Milled Corn Grains,corn_grits_white_food
+,"Corn Grits (Yellow, Feed Grade) No. 10","Particle size from 1.69 mm to 2.00 mm, passed through US Sieve No. 10 but are retained in US Sieve No. 12",corn_grits_yellow_feed_10
+,"Corn Grits (Yellow, Feed Grade) No. 12","Particle size from 1.42 mm to 1.68 mm, passed through US Sieve No. 12 but are retained in US Sieve No. 14",corn_grits_yellow_feed_12
+,"Corn Grits (Yellow, Feed Grade) No. 14","Particle size from 1.20 mm to 1.41 mm, passed through US Sieve No. 14 but are retained in US Sieve No. 16",corn_grits_yellow_feed_14
+,"Corn Grits (Yellow, Food Grade)",,corn_grits_yellow_food
+,"Corn Grits (Yellow, Food Grade)",Milled Corn Grains,corn_grits_yellow_food
+,Corn (White),"Cob, Glutinous",corn_white_glutinous
+,Corn (White),Glutinous,corn_white_glutinous
+,Corn (Yellow),Japanese,corn_yellow_japanese
+,Corn (Yellow),"Cob, Sweet Corn",corn_yellow_sweet
+,"Chicken Egg (Brown, Extra Large)",Extra Large,egg_brown_extralarge
+,"Chicken Egg (Brown, Extra Large)*",Extra Large,egg_brown_extralarge
+,"Chicken Egg (Brown, Extra Large)ᵃ",Extra Large,egg_brown_extralarge
+,"Chicken Egg (Brown, Large)",Large,egg_brown_large
+,"Chicken Egg (Brown, Medium)",Medium,egg_brown_medium
+,Chicken Egg,Medium,egg_medium_unspecified
+,Chicken Egg,Medium size,egg_medium_unspecified
+,"Chicken Egg (White, Extra Large)",66-70 grams/pc,egg_white_extralarge
+,"Chicken Egg (White, Extra Small)",46-50 grams/pc,egg_white_extrasmall
+,"Chicken Egg (White, Jumbo)",71> grams/pc,egg_white_jumbo
+,"Chicken Egg (White, Large)",61-65 grams/pc,egg_white_large
+,"Chicken Egg (White, Medium)",56-60 grams/pc,egg_white_medium
+,"Chicken Egg (White, Pewee)",41-45 grams/pc,egg_white_pewee
+,"Chicken Egg (White, Small)",51-55 grams/pc,egg_white_small
+,Alumahan,Medium (4-6pcs/kg),fish_alumahan
+,Alumahan (Indian Mackerel),Medium (4-6 pcs/kg),fish_alumahan
+,"Indian Mackerel (Alumahan), Local","Fresh, Whole Round (4-6 pcs/kg)",fish_alumahan
+,Bangus,Large,fish_bangus_large
+,"Bangus, Large",Large (1-2 pcs),fish_bangus_large
+,Milkfish (Bangus),Large (1-2 pcs/kg),fish_bangus_large
+,Bangus,Medium (3-4pcs/kg),fish_bangus_medium
+,"Bangus, Medium",Medium (3-4 pcs/kg),fish_bangus_medium
+,Milkfish (Bangus),Medium (3-4 pcs/kg),fish_bangus_medium
+,Bonito,,fish_bonito
+,Bonito (Frigate Tuna),,fish_bonito
+,Galunggong (Imported),"Male, Medium (12-14pcs/kg)",fish_galunggong_imported
+,Galunggong (Imported),Medium (12-14pcs/kg),fish_galunggong_imported
+,"Galunggong, Imported","Male, Medium (12-14 pcs/kg)",fish_galunggong_imported
+,"Roundscad (Galunggong), Imported","Male, Medium (12-14 pcs/kg), Frozen",fish_galunggong_imported
+,Galunggong (Local),"Male, Medium (12-14pcs/kg)",fish_galunggong_local
+,Galunggong (Local),Medium (12-14pcs/kg),fish_galunggong_local
+,"Galunggong, Local","Male, Medium (12-14 pcs/kg)",fish_galunggong_local
+,"Roundscad (Galunggong), Local","Male, Medium (12-14 pcs/kg), Fresh or Chilled",fish_galunggong_local
+,"Salmon Belly, Imported",,fish_salmon_belly_imported
+,"Salmon Belly, Local",,fish_salmon_belly_local
+,Salmon Head,,fish_salmon_head
+,"Salmon Head, Imported",,fish_salmon_head
+,"Salmon Head, Imported",Frozen,fish_salmon_head
+,Sardines (Tamban),,fish_sardines
+,"Sardines (Tamban), Local","Medium, Fresh or Chilled",fish_sardines
+,Squid,Medium,fish_squid
+,Squid (Pusit Bisaya),Medium,fish_squid
+,"Squid (Pusit Bisaya), Local",Medium,fish_squid
+,"Squid (Pusit Bisaya), Local","Medium, Fresh or Chilled",fish_squid
+,"Tambakol (Yellow-Fin Tuna), Local","Medium, Fresh or Chilled",fish_tambakol
+,Yellow-Fin Tuna (Tambakol),,fish_tambakol
+,"Yellow-Fin Tuna (Tambakol), Local","Medium, Fresh or Chilled",fish_tambakol
+,Tilapia,Medium (5-6 pcs/kg),fish_tilapia
+,Tilapia,"Medium (5-6 pcs/kg), Fresh",fish_tilapia
+,Tilapia,Medium (5-6pcs/kg),fish_tilapia
+,Avocado,,fruit_avocado
+,Avocado,Ripe,fruit_avocado
+,Calamansi,,fruit_calamansi
+,Banana (Lakatan),8-10 pcs/kg,fruit_lakatan
+,Banana (Lakatan),"Lakatan Variety, Ripe (8-10 pcs/kg)",fruit_lakatan
+,Banana (Latundan),10-12 pcs/kg,fruit_latundan
+,Banana (Latundan),"Latundan Variety, Ripe (10-12 pcs/kg)",fruit_latundan
+,Mango,"Carabao Variety, Ripe (3-4 pcs/kg)",fruit_mango
+,Mango (Carabao),3-4 pcs/kg,fruit_mango
+,Mango (Carabao),"Ripe, 3-4 pcs/kg",fruit_mango
+,Melon,,fruit_melon
+,Papaya,2-3 pcs/kg,fruit_papaya
+,Papaya,"Solo Variety, Ripe (2-3 pcs/kg)",fruit_papaya
+,Papaya,"Solo Variety, Ripe, 2-3 pcs/kg",fruit_papaya
+,Papaya,"Solo, Ripe, 2-3 pcs/kg",fruit_papaya
+,Pomelo,,fruit_pomelo
+,Pomelo,Ripe,fruit_pomelo
+,Banana (Saba),,fruit_saba
+,Banana (Saba),"Saba Variety, Ripe (7-10 pcs/kg)",fruit_saba
+,Watermelon,,fruit_watermelon
+,Watermelon,"Round, Ripe",fruit_watermelon
+,Mungbean,,mungbean
+,Mungbean,"Dried, Green",mungbean
+,Cooking Oil (Coconut),1 Liter/bottle,oil_coconut_1l
+,Cooking Oil (Coconut),350 ml/bottle,oil_coconut_350ml
+,Cooking Oil (Palm),1 Liter/bottle,oil_palm_1l
+,Cooking Oil (Palm),350 ml/bottle,oil_palm_350ml
+,Frozen Kasim,,pork_kasim_frozen
+,"Picnic Shoulder (Kasim), Imported",Frozen,pork_kasim_imported
+,"Pork Picnic Shoulder (Kasim), Imported",,pork_kasim_imported
+,"Picnic Shoulder (Kasim), Local",Fresh or Chilled,pork_kasim_local
+,Pork Ham,Kasim,pork_kasim_local
+,"Pork Picnic Shoulder (Kasim), Local",,pork_kasim_local
+,Frozen Liempo,,pork_liempo_frozen
+,"Belly (Liempo), Imported",Frozen,pork_liempo_imported
+,"Pork Belly (Liempo), Imported",,pork_liempo_imported
+,"Belly (Liempo), Local",Fresh or Chilled,pork_liempo_local
+,Pork Belly,Liempo,pork_liempo_local
+,"Pork Belly (Liempo), Local",,pork_liempo_local
+imported,Basmati,,rice_imported_basmati
+imported,Glutinous,,rice_imported_glutinous
+imported,Japonica/Jasponica,,rice_imported_japonica
+imported,Premium,5% broken,rice_imported_premium
+imported,Premium,Yellow Tag,rice_imported_premium_yellowtag
+imported,Regular Milled,20-40% bran streak,rice_imported_regularmilled
+imported,Regular Milled,White Tag,rice_imported_regularmilled_whitetag
+imported,Special,Blue Tag,rice_imported_special_bluetag
+imported,Other Special Rice,White Rice,rice_imported_special_white
+imported,Special,White Rice,rice_imported_special_white
+imported,Well Milled,1-19% bran streak,rice_imported_wellmilled
+imported,Well Milled,White Tag,rice_imported_wellmilled_whitetag
+kadiwa,Well Milled,1-19% bran streak,rice_kadiwa_wellmilled
+local,Basmati,,rice_local_basmati
+local,Glutinous,,rice_local_glutinous
+local,Japonica/Jasponica,,rice_local_japonica
+local,Premium,5% broken,rice_local_premium
+local,Premium,Yellow Tag,rice_local_premium_yellowtag
+local,Regular Milled,20-40% bran streak,rice_local_regularmilled
+local,Regular Milled,White Tag,rice_local_regularmilled_whitetag
+local,Special,Blue Tag,rice_local_special_bluetag
+local,Other Special Rice,Fragrant White Rice,rice_local_special_white
+local,Other Special Rice,White Rice,rice_local_special_white
+local,Special,White Rice,rice_local_special_white
+local,Well Milled,1-19% bran streak,rice_local_wellmilled
+local,Well Milled,White Tag,rice_local_wellmilled_whitetag
+,NFA,Well Milled,rice_nfa_wellmilled
+,P20 Benteng Bigas Meron Naᵃ,,rice_p20
+,Regular Milled (RFA100)ᵃ,100% broken,rice_rfa100
+,Well Milled (RFA25)ᵃ,25% broken,rice_rfa25
+,Premium (RFA5)ᵃ,5% broken,rice_rfa5
+,Salt (Iodized),,salt_iodized
+,Salt (Rock),,salt_rock
+,Chilli (Labuyo),,spice_chilli_labuyo
+,Chilli (Red),,spice_chilli_red
+,Chilli (Red),Tingala,spice_chilli_red
+,"Chilli (Red), Local",Tingala,spice_chilli_red
+,Garlic (Imported),,spice_garlic_imported
+,"Garlic, Imported",,spice_garlic_imported
+,"Garlic, Imported","Whole, covered with outer skin, 3.0 cm and 3.9 cm in diam.",spice_garlic_imported
+,Garlic (Native),,spice_garlic_local
+,"Garlic, Native/Local",,spice_garlic_local
+,"Garlic, Native/Local","Whole, covered with outer skin, 3.0 cm and 3.9 cm in diam.",spice_garlic_local
+,Ginger,,spice_ginger
+,Ginger,"Fairly well-matured, Medium (150-300 gm)",spice_ginger
+,"Ginger, Local","Fairly well-matured, Medium (150-300",spice_ginger
+,"Ginger, Local","Fairly well-matured, Medium (150-300 gm)",spice_ginger
+,"Ginger, Local","Fresh, Loose, Medium (150-300 gm)",spice_ginger
+,Red Onion (Imported),,spice_redonion_imported
+,Red Onion (Imported)b,,spice_redonion_imported
+,"Red Onion, Imported",,spice_redonion_imported
+,"Red Onion, Imported",Medium (13-15 pcs/kg),spice_redonion_imported
+,"Red Onion, Imported",Large,spice_redonion_imported_large
+,Red Onion,13-15 pcs/kg,spice_redonion_local
+,"Red Onion, Local",13-15 pcs/kg,spice_redonion_local
+,"Red Onion, Local",Medium (13-15 pcs/kg),spice_redonion_local
+,"Red Onion, Local",gm) 13-15 pcs/kg,spice_redonion_local
+,White Onion (Imported),,spice_whiteonion_imported
+,"White Onion, Imported",,spice_whiteonion_imported
+,"White Onion, Imported",Medium (13-15 pcs/kg),spice_whiteonion_imported
+,"White Onion, Imported",Large,spice_whiteonion_imported_large
+,White Onion,,spice_whiteonion_local
+,"White Onion, Local",,spice_whiteonion_local
+,"White Onion, Local",Medium (13-15 pcs/kg),spice_whiteonion_local
+,Sugar (Brown),,sugar_brown
+,Sugar (Refined),,sugar_refined
+,Sugar (Washed),,sugar_washed
+,Ampalaya,4-5 pcs/kg,veg_ampalaya
+,Bitter Gourd (Ampalaya),4-5 pcs/kg,veg_ampalaya
+,Bell Pepper (Green),Medium (151-250gm/pc),veg_bellpepper_green
+,"Bell Pepper (Green), Local",Medium (151-250 gm/pc),veg_bellpepper_green
+,"Bell Pepper (Green), Local",Medium (151-250gm/pc),veg_bellpepper_green
+,Bell Pepper (Red),Medium (151-250gm/pc),veg_bellpepper_red
+,"Bell Pepper (Red), Local",Medium (151-250 gm/pc),veg_bellpepper_red
+,"Bell Pepper (Red), Local",Medium (151-250gm/pc),veg_bellpepper_red
+,"Broccoli, Imported",Medium (8-10 cm diam./bunch hd),veg_broccoli_imported
+,Broccoli,,veg_broccoli_local
+,Broccoli,Medium (8-10 cm diameter/bunch hd),veg_broccoli_local
+,"Broccoli, Local",Medium (8-10 cm diam./bunch hd),veg_broccoli_local
+,"Broccoli, Local",Medium (8-10 cm diameter/bunch hd),veg_broccoli_local
+,Cabbage (Rare Ball),510 gm - 1 kg/head,veg_cabbage_rareball
+,Cabbage (Rare Ball),Medium,veg_cabbage_rareball
+,"Cabbage (Rare Ball), Local",510 gm - 1 kg/head,veg_cabbage_rareball
+,Cabbage (Scorpio),750 gm - 1 kg/head,veg_cabbage_scorpio
+,"Cabbage (Scorpio), Local",750 gm - 1 kg/head,veg_cabbage_scorpio
+,Cabbage (Wonder Ball),510 gm - 1 kg/head,veg_cabbage_wonderball
+,Cabbage (Wonder Ball),Medium,veg_cabbage_wonderball
+,"Cabbage (Wonder Ball), Local",510 gm - 1 kg/head,veg_cabbage_wonderball
+,Carrots,8-10 pcs,veg_carrots
+,Carrots,8-10 pcs/kg,veg_carrots
+,"Carrots, Local",8-10 pcs/kg,veg_carrots
+,"Carrots, Local",Medium (8-10 pcs/kg),veg_carrots
+,Cauliflower,Medium (8-10 cm diameter/bunch hd),veg_cauliflower
+,"Cauliflower, Local",Medium (8-10 cm diam./bunch hd),veg_cauliflower
+,"Cauliflower, Local",Medium (8-10 cm diameter/bunch hd),veg_cauliflower
+,Celery,Medium (501-800 g),veg_celery
+,"Celery, Local",Medium (501-800 gm),veg_celery
+,Chayote,,veg_chayote
+,Chayote,Medium (301-400 g),veg_chayote
+,"Chayote, Local",Medium (301-400 gm),veg_chayote
+,"Chilli (Green), Local",Haba/Panigang,veg_chilli_green
+,Eggplant,3-4 Small Bundles,veg_eggplant
+,Habichuelas (Baguio Beans),,veg_habichuelas
+,"Habichuelas/Baguio Beans, Local",,veg_habichuelas
+,Habitchuelas (Baguio Beans),,veg_habichuelas
+,Lettuce (Green Ice),,veg_lettuce_greenice
+,"Lettuce (Green Ice), Local",,veg_lettuce_greenice
+,Lettuce (Iceberg),Medium (301-450 cm diameter/bunch,veg_lettuce_iceberg
+,Lettuce (Iceberg),Medium (301-450 cm diameter/bunch hd),veg_lettuce_iceberg
+,"Lettuce (Iceberg), Local",Medium (301-450 cm diam./bunch hd),veg_lettuce_iceberg
+,Lettuce (Romaine),,veg_lettuce_romaine
+,Lettuce (Romaine),hd),veg_lettuce_romaine
+,"Lettuce (Romaine), Local",,veg_lettuce_romaine
+,Pechay (Baguio),,veg_pechay_baguio
+,Pechay Baguio,,veg_pechay_baguio
+,"Pechay Baguio, Local",,veg_pechay_baguio
+,Native Pechay,3-4 Small Bundles,veg_pechay_native
+,Pechay (Native),3-4 Small Bundles,veg_pechay_native
+,White Potato,10-12 pcs,veg_potato
+,White Potato,10-12 pcs/kg,veg_potato
+,"White Potato, Local",10-12 pcs/kg,veg_potato
+,"White Potato, Local",Medium (10-12 pcs/kg),veg_potato
+,Pole Sitao,3-4 Small Bundles,veg_sitao
+,Sitao,3-4 Small Bundles,veg_sitao
+,Squash,Flat-round and regularly ridged,veg_squash
+,Squash,Suprema Variety,veg_squash
+,Tomato,15-18 pcs/kg,veg_tomato
+,Tomato,"Ripe, 15-18 pcs/kg",veg_tomato
